@@ -1,0 +1,18 @@
+
+Library Book Records
+
+Book ID: 101
+Book Name: Introduction to Programming
+Author: John Smith
+
+Book ID: 102
+Book Name: Database Management System
+Author: Thomas Connolly
+
+Book ID: 103
+Book Name: Software Engineering
+Author: Ian Sommerville
+
+Book ID: 104
+Book Name: Computer Networks
+Author: Andrew Tanenbaum
